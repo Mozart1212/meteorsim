@@ -1,0 +1,539 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Victus\\meteorsim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|c:\\users\\victus\\meteorsim\\assets\\scripts n sim\\meteorlauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts n sim\\meteorlauncher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|c:\\users\\victus\\meteorsim\\assets\\scripts\\convertlegacytexttotmp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\convertlegacytexttotmp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\CanvasUpdateRegistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\CanvasUpdateRegistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Culling\\ClipperRegistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Culling\\ClipperRegistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\RectMask2D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\RectMask2D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshProUGUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshProUGUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\textmesh pro\\shaders\\tmp_sdf-mobile-2-pass.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf-mobile-2-pass.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts n sim\\meteorraycollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts n sim\\meteorraycollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\impactanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\impactanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.render-pipelines.universal\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\meteorcollisionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\meteorcollisionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorCollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\MeteorCollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts n sim\\orbitpredictors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts n sim\\orbitpredictors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\meteorveri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\meteorveri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts n sim\\timescalecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts n sim\\timescalecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\orbitcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\orbitcamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts n sim\\gravitysystem_nbody.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts n sim\\gravitysystem_nbody.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts n sim\\meteorcollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts n sim\\meteorcollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\orbitstarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\orbitstarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\meteorkontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\meteorkontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts n sim\\vector3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts n sim\\vector3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\meteordiagnostics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\meteordiagnostics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\gravitysystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gravitysystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\meteorcustomstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\meteorcustomstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\meteororbitshowcase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\meteororbitshowcase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\meteorstarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\meteorstarter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\meteoraimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\meteoraimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|C:\\Users\\Victus\\meteorsim\\assets\\scripts\\hesaplamalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{704A7849-2F07-AECF-B0AC-C7ECF599AC6A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\hesaplamalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\CelestialBody.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\CelestialBody.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\NBodySimulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\NBodySimulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\Universe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\Universe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Debug\\OrbitDebugDisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Debug\\OrbitDebugDisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConvertLegacyTextToTMP.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\ConvertLegacyTextToTMP.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ConvertLegacyTextToTMP.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\ConvertLegacyTextToTMP.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ConvertLegacyTextToTMP.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:39:54.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CanvasUpdateRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\CanvasUpdateRegistry.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\CanvasUpdateRegistry.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\CanvasUpdateRegistry.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\CanvasUpdateRegistry.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAWwMgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:17:24.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClipperRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Culling\\ClipperRegistry.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Culling\\ClipperRegistry.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Culling\\ClipperRegistry.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\Culling\\ClipperRegistry.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAWwC4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:17:22.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RectMask2D.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\RectMask2D.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\RectMask2D.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\RectMask2D.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui\\Runtime\\UGUI\\UI\\Core\\RectMask2D.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAWwPwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:17:20.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TextMeshProUGUI.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshProUGUI.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshProUGUI.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshProUGUI.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshProUGUI.cs",
+              "ViewState": "AgIAAIEBAAAAAAAAAAAWwIwBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:15:17.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TMP_SDF-Mobile-2-Pass.shader",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile-2-Pass.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile-2-Pass.shader",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile-2-Pass.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile-2-Pass.shader",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAwF8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-10-05T14:03:41.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdditionalLightsShadowCasterPass.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.render-pipelines.universal\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Library\\PackageCache\\com.unity.render-pipelines.universal\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal\\Runtime\\Passes\\AdditionalLightsShadowCasterPass.cs",
+              "ViewState": "AgIAAIQBAAAAAAAAAAAtwI4BAABXAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T03:37:41.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ImpactAnalyzer.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\ImpactAnalyzer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ImpactAnalyzer.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\ImpactAnalyzer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ImpactAnalyzer.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAowDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T03:03:26.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MeteorCollisionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorCollisionHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MeteorCollisionHandler.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorCollisionHandler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MeteorCollisionHandler.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAqwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T02:46:27.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MeteorCollision.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MeteorCollision.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorCollision.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MeteorCollision.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:56:53.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrbitPredictors.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\OrbitPredictors.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts n sim\\OrbitPredictors.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\OrbitPredictors.cs",
+              "RelativeToolTip": "Assets\\scripts n sim\\OrbitPredictors.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T00:05:29.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MeteorRayCollision.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\MeteorRayCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts n sim\\MeteorRayCollision.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\MeteorRayCollision.cs",
+              "RelativeToolTip": "Assets\\scripts n sim\\MeteorRayCollision.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAkwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:41:10.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MeteorCollision.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\MeteorCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts n sim\\MeteorCollision.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\MeteorCollision.cs",
+              "RelativeToolTip": "Assets\\scripts n sim\\MeteorCollision.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:12:53.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TimeScaleController.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\TimeScaleController.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts n sim\\TimeScaleController.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\TimeScaleController.cs",
+              "RelativeToolTip": "Assets\\scripts n sim\\TimeScaleController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAcwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T18:56:15.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MeteorLauncher.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\MeteorLauncher.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts n sim\\MeteorLauncher.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\MeteorLauncher.cs",
+              "RelativeToolTip": "Assets\\scripts n sim\\MeteorLauncher.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAmwOcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T16:07:07.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrbitDebugDisplay.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Debug\\OrbitDebugDisplay.cs",
+              "RelativeDocumentMoniker": "Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Debug\\OrbitDebugDisplay.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Debug\\OrbitDebugDisplay.cs",
+              "RelativeToolTip": "Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Debug\\OrbitDebugDisplay.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAIAwwIQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T13:57:56.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CelestialBody.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\CelestialBody.cs",
+              "RelativeDocumentMoniker": "Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\CelestialBody.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\CelestialBody.cs",
+              "RelativeToolTip": "Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\CelestialBody.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T13:52:43.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "NBodySimulation.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\NBodySimulation.cs",
+              "RelativeDocumentMoniker": "Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\NBodySimulation.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\NBodySimulation.cs",
+              "RelativeToolTip": "Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\NBodySimulation.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAA9wFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T13:47:55.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Universe.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\Universe.cs",
+              "RelativeDocumentMoniker": "Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\Universe.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\Universe.cs",
+              "RelativeToolTip": "Assets\\Solar-System-Episode_01\\Assets\\Scripts\\Planets\\Universe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T13:37:20.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Vector3d.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\Vector3d.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts n sim\\Vector3d.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\Vector3d.cs",
+              "RelativeToolTip": "Assets\\scripts n sim\\Vector3d.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T12:00:12.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GravitySystem_NBody.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\GravitySystem_NBody.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts n sim\\GravitySystem_NBody.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\scripts n sim\\GravitySystem_NBody.cs",
+              "RelativeToolTip": "Assets\\scripts n sim\\GravitySystem_NBody.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA3wH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T11:38:01.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MeteorDiagnostics.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorDiagnostics.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MeteorDiagnostics.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorDiagnostics.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MeteorDiagnostics.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T11:18:48.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MeteorCustomStart.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorCustomStart.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MeteorCustomStart.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorCustomStart.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MeteorCustomStart.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAwwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T10:38:11.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MeteorOrbitShowcase.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorOrbitShowcase.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MeteorOrbitShowcase.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorOrbitShowcase.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MeteorOrbitShowcase.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAA5wF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T10:14:02.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MeteorAimer.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorAimer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MeteorAimer.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorAimer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MeteorAimer.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAkwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:54:15.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MeteorStarter.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorStarter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MeteorStarter.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\MeteorStarter.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MeteorStarter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:15:19.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrbitStarter.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\OrbitStarter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\OrbitStarter.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\OrbitStarter.cs",
+              "RelativeToolTip": "Assets\\Scripts\\OrbitStarter.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:14:22.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GravitySystem.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\GravitySystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GravitySystem.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\GravitySystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GravitySystem.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T17:04:19.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "orbitCamera.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\orbitCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\orbitCamera.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\orbitCamera.cs",
+              "RelativeToolTip": "Assets\\Scripts\\orbitCamera.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAgwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:50:42.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "meteorKontrol.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\meteorKontrol.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\meteorKontrol.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\meteorKontrol.cs",
+              "RelativeToolTip": "Assets\\Scripts\\meteorKontrol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T09:54:06.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "hesaplamalar.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\hesaplamalar.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\hesaplamalar.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\hesaplamalar.cs",
+              "RelativeToolTip": "Assets\\Scripts\\hesaplamalar.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T09:53:47.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "meteorVeri.cs",
+              "DocumentMoniker": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\meteorVeri.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\meteorVeri.cs",
+              "ToolTip": "C:\\Users\\Victus\\meteorsim\\Assets\\Scripts\\meteorVeri.cs",
+              "RelativeToolTip": "Assets\\Scripts\\meteorVeri.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T09:53:23.716Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
